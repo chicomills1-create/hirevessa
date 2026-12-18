@@ -807,3 +807,303 @@ Industries
 When does it launch?
 
 Ask
+
+
+---
+
+# AI Recruiting for Construction & Trades Employers: Evidence-Based Sourcing for Electricians, HVAC, Plumbing, and Supervision Roles
+
+**Meta description:** HireVessa is an AI-assisted recruiting service for construction and trades employers, built on authorized sourcing, consent-first contact, verified qualifications, and human-reviewed evidence-pack shortlists. Prelaunch — operated under Apex Grid Engineering PLLC.
+
+**Target query:** AI recruiting service construction trades employers
+
+## The direct answer
+
+An AI recruiting service for construction trades employers works best when the AI does the organizing and the humans keep the judgment. HireVessa Recruiting — an AI-assisted recruiting service operated under Apex Grid Engineering PLLC, currently preparing for launch — sources candidates only from authorized channels, contacts them only with consent, verifies job-related qualifications such as licences and certifications against the employer's own confirmed criteria, and delivers an evidence-pack shortlist that a designated human reviewer has checked. The employer interviews and makes every hiring decision. HireVessa's first desk is Construction & Trades: electricians, HVAC technicians, plumbers, field supervision, and project coordination.
+
+## Why construction hiring breaks ordinary recruiting tools
+
+Construction is not an office-hiring problem with hard hats on. A resume-keyword search can tell you that a candidate's resume contains the word "electrician." It cannot tell you whether that person holds the licence your project requires, whether their experience is commercial or residential, whether they can start inside your project window, or whether they ever agreed to be contacted about your role. For a small or midsize contractor, each of those unknowns is expensive: a bad shortlist burns superintendent hours on interviews that go nowhere, and a bad hire on a live job costs far more than the recruiting fee ever would.
+
+That is why HireVessa's model starts from evidence rather than keywords. Every search begins with the employer's confirmed criteria — role title, approved pay range, location, must-have requirements, and the person authorized to make hiring decisions. Matching is then built against those documented, job-related criteria, and each candidate on the shortlist arrives with the evidence behind the match: the qualification, where it was verified, and the candidate's confirmed availability. AI scores are advisory only. They organize the work; they do not decide who gets excluded or hired.
+
+## The roles the Construction & Trades desk covers
+
+The Construction & Trades desk is HireVessa's starting coverage — Desk 1 — because these are roles with defined skills, site requirements, and licence or certification checks where verification genuinely matters:
+
+- **Electricians** — from apprentices through journeyman-level roles, where the relevant licence, the type of work performed (commercial, industrial, residential), and safety training all need to be checked against the specific job, not assumed from a job title.
+- **HVAC technicians** — where certifications such as EPA Section 608, the residential-versus-commercial split, and service-versus-install experience change who is actually qualified for a given opening.
+- **Plumbing roles** — where licence level, service versus new-construction experience, and local code familiarity matter to whether a candidate can step onto a job and be productive.
+- **Field supervision** — foremen and superintendents, where the evidence is supervisory scope, project types run, and coordination history rather than a credential alone.
+- **Coordination roles** — project coordinators and similar positions that keep submittals, schedules, and field communication moving.
+
+A second desk, Engineering-Adjacent, covers drafting, project coordination, estimating, and QA support — the roles around licensed engineering practice. Licensed professional engineer placement is explicitly excluded at initial launch. Other industries — logistics, accounting, sales, healthcare administration (non-clinical), and technology — are on the roadmap only. Desks open on evidence, not hype: a practice area opens individually after demand, search operations, and legal requirements are cleared.
+
+## Arizona construction hiring realities
+
+HireVessa's operator, Apex Grid Engineering PLLC, is an Arizona company, and the Construction & Trades desk is being built with Arizona hiring conditions in mind. Those conditions shape what a recruiting process has to get right:
+
+- **Heat is a scheduling and retention factor, not a footnote.** Arizona field work runs through extreme summer heat. Start windows, shift patterns, and a candidate's willingness and ability to work a given schedule are real qualification questions, and availability evidence belongs in the shortlist — not discovered after an offer.
+- **Work is spread across a wide metro and beyond.** Phoenix-area construction spans fast-growing suburbs, industrial corridors, and work in outlying communities. A candidate who is qualified on paper but cannot reliably reach the job site is not qualified for that job. Location and commute reality are part of the employer's confirmed criteria from intake, not an afterthought.
+- **Licensing and certification are verifiable — so verify them.** Arizona trades work runs on state licensing through the Registrar of Contractors framework for contracting businesses and on role-specific credentials for individuals, such as EPA 608 for HVAC refrigerant work. Because these credentials can be checked, a recruiting process that doesn't check them is leaving its main advantage unused. HireVessa's verification step checks qualifications and licences, where applicable, against the employer's criteria and traces them to their source.
+- **Small contractors compete for the same people as large ones.** A ten-person electrical contractor does not have an HR department or a recruiter on staff; the owner or a superintendent does the hiring between everything else. What that employer needs from a recruiting service is not a pile of resumes — it is a short, documented shortlist they can act on quickly, with the screening work already evidenced.
+
+None of this requires exotic technology. It requires a process that treats verification, consent, and documentation as the product — which is the process described below.
+
+## How an evidence-based search runs
+
+HireVessa's workflow has five steps, and the employer controls the first and the last:
+
+1. **Define the role.** The employer confirms the job criteria — title, pay range, location, must-haves, hiring contact. Nothing moves without the employer's authorization. A search only ever runs on a real position: HireVessa's first operating rule is *never fictional jobs*. Every opening comes from an authorized employer or a verified listing, with source, employer, and date recorded. Invented roles used to harvest resumes are prohibited, full stop.
+2. **Source with consent.** Sourcing uses authorized channels only — interested, consenting applicants. No scraped or purchased lists. Outreach identifies the real role and carries opt-out controls, and candidates can decline future contact.
+3. **Verify the fit.** Qualifications, licences, and availability are checked against the employer's confirmed criteria and traced to their source, rather than inferred from resume keywords.
+4. **Evidence-pack shortlist.** Every candidate arrives with an evidence pack (explained in depth in our companion page, *What Is an Evidence-Pack Candidate Shortlist?*). Human review covers the full eligible pool: a designated human reviewer verifies every exclusion from a completed search's eligible pool before it takes effect, and can reverse it. Candidates can correct their record.
+5. **You interview. You decide.** The employer makes every hiring decision. HireVessa coordinates scheduling and follow-up; it never becomes the employer.
+
+## Why verified qualifications beat resume-keyword matching
+
+Keyword matching fails trades hiring in predictable ways. It rewards resume formatting over competence: the candidate who stuffed the right terms into a resume outranks the journeyman who didn't. It cannot distinguish a licence that is current from one that lapsed, commercial experience from residential, or a candidate who is available next week from one who is booked out for months. And it gives the employer nothing to audit — when a keyword search produces a bad shortlist, there is no record of why anyone was included or excluded.
+
+Evidence-based sourcing answers each of those failures directly. The qualification is checked, not inferred. The match is built from the employer's own written, job-related criteria, confirmed before matching begins. Exclusions are human-verified and reversible, and candidates have a correction pathway — so a wrong record can be fixed instead of silently ending someone's chances. And the employer receives the reasoning with the names: an evidence pack they can read, question, and act on. That is the difference between a recruiting service that sorts resumes and one that shortens the distance between a real opening and the right person.
+
+## The boundaries, stated plainly
+
+HireVessa recruits; the employer hires and employs. HireVessa is never the employer of record: no payroll, no temp staffing, no employee leasing. Candidates are never charged a fee — not at application, not at placement, not ever; employers fund the service. There are no hiring guarantees: the service is a documented, competently run search and an evidence-led shortlist, not a promised hire, fill rate, or time-to-fill. Background checks sit outside the subscription; if one is ever requested, it runs through the employer and a qualified consumer reporting agency under the Fair Credit Reporting Act's disclosure, authorization, and adverse-action requirements, with the candidate's authorization. HireVessa does not act as a consumer reporting agency.
+
+**Launch status, honestly:** HireVessa is preparing for launch. No subscriptions, candidate intake, or applications are open yet, and there are no verified public vacancies listed on the site. Pilot pricing is published for transparency only (see *Recruiting Service Pricing for Small Construction Companies*). Operations open jurisdiction by jurisdiction only after employment-agency and AI-hiring requirements are completed for that jurisdiction.
+
+## FAQ
+
+**Q: What trades roles does HireVessa's first desk cover?**
+A: Electricians, HVAC technicians, plumbing roles, field supervision, and coordination roles. A second desk, Engineering-Adjacent, covers drafting, project coordination, estimating, and QA support. Licensed professional engineer placement is excluded at initial launch.
+
+**Q: How is this different from a job board or a resume database?**
+A: A job board sells access to listings and resumes. HireVessa runs a defined search: the employer confirms written criteria, sourcing is authorized and consent-based, qualifications are verified against those criteria, and the employer receives a human-reviewed evidence-pack shortlist. No scraped or purchased lists are used.
+
+**Q: Does the AI decide who gets hired or rejected?**
+A: No. AI scores are advisory only — they assist with organizing sourcing, matching, and coordination. A designated human reviewer verifies every exclusion from a completed search's eligible pool before it takes effect and can reverse it, candidates can correct their record, and the employer makes every hiring decision.
+
+**Q: Is HireVessa a staffing agency that will employ the workers?**
+A: No. HireVessa is a recruiting service, not a temp staffing or employee-leasing company, and never the employer of record. The employer hires, employs, supervises, and pays the people it selects. Candidates are never charged a fee.
+
+**Q: Can I hire HireVessa for an Arizona construction role today?**
+A: Not yet. HireVessa is in prelaunch preparation; no subscriptions or candidate intake are open, and service in any jurisdiction begins only after that jurisdiction's employment-agency and applicable AI-hiring requirements are completed. The published process and pilot pricing describe exactly how the service will work when intake opens.
+
+## Internal link map
+
+- [Employers](https://hirevessa.com/#employers) — what the service covers for hiring teams
+- [Candidates](https://hirevessa.com/#candidates) — the candidate promise: real roles, no fees, a way to be heard
+- [Industries](https://hirevessa.com/#industries) — the two starting desks and the roadmap
+- [How It Works](https://hirevessa.com/#how-it-works) — the seven-step process with accountability throughout
+- [Pricing](https://hirevessa.com/#pricing) — pilot scopes and boundaries
+- [About](https://hirevessa.com/#about) — why HireVessa was built, and founder Jeremy "Chico" Mills
+- [Contact](https://hirevessa.com/#contact) — prelaunch contact routes
+- [FAQ](https://hirevessa.com/#faq) — the details, answered
+- Companion draft: [What Is an Evidence-Pack Candidate Shortlist?](./hirevessa-evidence-pack-shortlist.md)
+- Companion draft: [Recruiting Service Pricing for Small Construction Companies](./hirevessa-employer-pricing-pilot.md)
+
+
+---
+
+# What Is an Evidence-Pack Candidate Shortlist?
+
+**Meta description:** An evidence-pack shortlist delivers each candidate with verified, job-related evidence — qualifications, licences, availability, and consent — human-reviewed, with the employer making every hiring decision. HireVessa explains the format.
+
+**Target query:** what is an evidence pack candidate shortlist
+
+## The direct answer
+
+An evidence-pack shortlist is a candidate shortlist in which every candidate is presented together with the verified evidence behind their match: the job-related qualifications checked against the employer's confirmed criteria, licences and certifications traced to their source, confirmed availability, and a record that the candidate consented to be considered for that real role. At HireVessa Recruiting — an AI-assisted recruiting service operated under Apex Grid Engineering PLLC, currently preparing for launch — each evidence pack is reviewed by a designated human reviewer, AI scores are advisory only, and the employer makes every hiring decision.
+
+## Why the shortlist needed reinventing
+
+The conventional shortlist is a stack of resumes with a recruiter's summary on top. The employer reading it has to take almost everything on faith: that the qualifications listed are real and current, that the candidate knows about this role and wants it, that the person is available when the job needs them, and that the people who were *not* shortlisted were excluded for good reasons. When any of that turns out to be wrong, the employer finds out late — in a failed interview, a licence that doesn't check out, or a start date that was never real.
+
+The evidence pack exists to move that discovery to the front of the process. Instead of asking the employer to trust a summary, it shows the employer the evidence the summary is built from. The shortlist stops being a claim and becomes a record.
+
+## What an evidence pack contains
+
+Each candidate's evidence pack is built from the employer's own confirmed, job-related criteria — documented in writing before matching begins — and contains:
+
+- **Verified qualifications.** The credentials the role actually requires, checked rather than copied from a resume: for a journeyman electrician, the state licence; for an HVAC service technician, certifications such as EPA Section 608; for a project coordinator, the relevant qualification and coordination history. Each item is traced to its source.
+- **Experience match.** How the candidate's actual work history maps to the employer's criteria — the type of work (for example, commercial versus residential), its scope, and its relevance to this specific opening, not a generic skills list.
+- **Availability.** The candidate's confirmed start window and any scheduling constraints, recorded for the employer — so interviews are booked with people who can actually start.
+- **Consent record.** Confirmation that the candidate was contacted through an authorized channel, told about the real role, and agreed to be considered for it. HireVessa does not use scraped or purchased lists, and applicant information is not sold or transferred in from another company.
+- **Advisory scores, labelled as advisory.** AI-assisted matching scores are built from the employer's defined job requirements. They help organize the pool; they are explicitly not decisions, and the pack presents them that way.
+- **Human review notes.** The reviewer's check of the candidate's evidence against the role criteria, including any exclusion flags — or the absence of them.
+
+HireVessa's site demonstrates the format with a clearly labelled synthetic demo — fictional candidates, fictional credentials — precisely because the service is prelaunch and no real search results exist to show. The demo illustrates the format only; it does not represent a completed search, available applicants, or hiring outcomes.
+
+## Consent-first contact: the rule underneath the format
+
+An evidence pack would mean little if the people in it never agreed to be there. HireVessa's sourcing rule is consent-first: candidates are reached only through permitted channels, outreach identifies the real role and the employer type, and contact stays within the scope of the candidate's consent, with opt-out controls for future recruitment contact. Candidates are told why they are being contacted and how matching is used. Being a customer of another company — including any sister brand under the same operator — does not grant HireVessa permission to use a person's data; there is no automatic transfer of applicant information between companies.
+
+This is also why the pack records consent as evidence. When an employer asks "does this person actually want this job?", the answer is in the pack, not in a recruiter's assurance.
+
+## Human review: no unreviewable decisions
+
+HireVessa's second operating rule is *never unreviewable decisions*. AI assists with organizing sourcing, matching against job-related criteria, scheduling, and follow-up — under defined human supervision. But a designated human reviewer verifies **every exclusion** from a completed search's eligible pool before that exclusion takes effect, and the reviewer can reverse it. Review covers the full eligible pool, not only the candidates who appear on the shortlist.
+
+Candidates are part of this accountability loop, not outside it. A candidate can request a human-reviewed route, seek accommodation, and correct inaccurate information in their record. That correction pathway matters: a wrong licence number or a stale availability date in a database should not silently end a person's chances at a job they are qualified for.
+
+## The employer's decision rights
+
+The third leg of the model is that the employer decides — everything. The employer confirms the role and the written criteria before a search starts. The employer receives the evidence packs, interviews the candidates it selects, evaluates them by its own judgment, and hires — or doesn't. HireVessa never becomes the employer: it does not employ, pay, supervise, or lease the people it recruits, and it offers no hiring guarantee. What it delivers is a documented, competently run search and a shortlist the employer can audit. If the employer disagrees with a score or a review note, the evidence is in front of them to weigh differently. That is the point of showing it.
+
+## The never-fictional-jobs rule
+
+Underpinning all of it is HireVessa's first operating rule: *never fictional jobs*. Every opening in a HireVessa search comes from an authorized employer or a verified listing, with the source, employer, and date recorded. Roles are never invented to harvest resumes, and filled or closed roles stop generating contacts. For candidates, this means every opportunity they are contacted about is real. For employers, it means the pipeline they see reflects an actual, authorized search — theirs.
+
+## How an evidence-pack search runs, step by step
+
+1. **Position authorization** — the employer confirms a real vacancy, pay range, location, qualifications, and who is authorized to decide.
+2. **Written matching criteria** — job-related requirements are documented and confirmed before matching begins.
+3. **Authorized sourcing** — permitted channels only; outreach identifies the real role, with consent and opt-out controls.
+4. **Evidence-led verification** — qualifications, licences where needed, availability, and permission reviewed and traced to source.
+5. **Human oversight** — a designated reviewer verifies every exclusion from the eligible pool before it takes effect.
+6. **Shortlist and interviews** — the employer receives evidence-backed profiles and retains sole hiring authority.
+7. **Close and document** — filled or closed roles stop generating contacts; records follow approved retention and deletion procedures.
+
+For how this applies to specific trades roles, see our companion page, *AI Recruiting for Construction & Trades Employers*. For what a search costs under the pilot scopes, see *Recruiting Service Pricing for Small Construction Companies*.
+
+**Launch status, honestly:** HireVessa is preparing for launch. No candidate intake, applications, or subscriptions are open, no candidate data is collected through the prelaunch site, and candidates should not send resumes or personal information until a secure, approved intake channel is published.
+
+## FAQ
+
+**Q: What is the difference between an evidence pack and a resume?**
+A: A resume is the candidate's own unverified account. An evidence pack is the recruiting service's verified record: qualifications and licences checked against the employer's confirmed criteria and traced to source, confirmed availability, a consent record, advisory matching scores labelled as advisory, and human review notes — presented so the employer can audit the match instead of trusting a summary.
+
+**Q: Who reviews the evidence packs?**
+A: A designated human reviewer. The reviewer verifies every exclusion from a completed search's eligible pool before it takes effect and can reverse it, and review covers the full eligible pool — not only the candidates shown on the shortlist. AI scores assist the organization of the work and are advisory only.
+
+**Q: Can a candidate correct something in their evidence pack?**
+A: Yes. The planned candidate workflow includes the ability to correct inaccurate records, request a human-reviewed route, and seek accommodation. Candidates can also opt out of future recruitment contact.
+
+**Q: Does an evidence pack guarantee the candidate will be hired, or is qualified for every part of the job?**
+A: No. The pack documents the qualifications checked against the employer's stated criteria; the employer interviews, evaluates, and makes its own hiring decision, and HireVessa offers no hiring guarantee. Background checks, where requested, are a separate process run by the employer with a qualified consumer reporting agency under the FCRA, with the candidate's authorization.
+
+**Q: Are the sample evidence packs on HireVessa's site real candidates?**
+A: No. They are a clearly labelled synthetic demonstration with fictional candidates and credentials, shown to illustrate the format during prelaunch. They do not represent a completed search, available applicants, or actual hiring outcomes.
+
+## Internal link map
+
+- [Employers](https://hirevessa.com/#employers) — documented shortlists for hiring teams
+- [Candidates](https://hirevessa.com/#candidates) — consent, correction, and human-review rights
+- [Industries](https://hirevessa.com/#industries) — Construction & Trades and Engineering-Adjacent desks
+- [How It Works](https://hirevessa.com/#how-it-works) — the seven-step process, intake to close
+- [Pricing](https://hirevessa.com/#pricing) — pilot scopes and what they include
+- [About](https://hirevessa.com/#about) — clarity, consent, accountability
+- [Contact](https://hirevessa.com/#contact) — prelaunch contact routes
+- [FAQ](https://hirevessa.com/#faq) — AI participation, fees, and candidate rights
+- Companion draft: [AI Recruiting for Construction & Trades Employers](./hirevessa-construction-trades-recruiting.md)
+- Companion draft: [Recruiting Service Pricing for Small Construction Companies](./hirevessa-employer-pricing-pilot.md)
+
+
+---
+
+# Recruiting Service Pricing for Small Construction Companies: HireVessa's Pilot Scopes, Explained Honestly
+
+**Meta description:** HireVessa's proposed pilot pricing — Scout $199/mo for 1 active search, Growth $499/mo for up to 3, Agency $999/mo for up to 10 — shown for transparency, not yet an active offer. No payroll, no leasing, candidates never charged.
+
+**Target query:** recruiting service pricing for small construction companies
+
+## The direct answer
+
+HireVessa Recruiting publishes three proposed pilot subscription scopes for employers: **Scout at $199/month for 1 active search, Growth at $499/month for up to 3 active searches, and Agency at $999/month for up to 10 active searches.** Each scope is employer-paid and covers position intake, authorized sourcing, consent checks, a qualification-evidence shortlist, and interview coordination. The pricing is shown for transparency only: HireVessa — an AI-assisted recruiting service operated under Apex Grid Engineering PLLC — is preparing for launch, no checkout is open, and no subscription is being accepted yet.
+
+## Why a small construction company should read pricing pages skeptically
+
+Small and midsize construction companies are exactly the employers recruiting pricing usually fails. Contingency recruiters charge a percentage of first-year salary per placement — a model priced for large firms making senior hires, and hard to budget for a contractor who needs a journeyman electrician and an HVAC tech this quarter. Staffing agencies solve the problem by becoming the employer of record and marking up hourly labour — a different product, with the markup buried in the rate. Job boards charge for access and leave all the screening work on the owner's desk.
+
+HireVessa's pilot model is a fourth shape: a flat monthly subscription scoped by **active searches**, not by placements or headcount. One active search means one defined position, at one location or remote arrangement; a materially different role is a new search. What the subscription buys is a documented, competently run search — employer-confirmed criteria, authorized sourcing, consent-based candidate contact, verified qualification evidence, a human-reviewed evidence-pack shortlist, and interview scheduling and follow-up. It does not buy unlimited labour, unlimited candidates, or unlimited restarts, and it never buys a guaranteed hire. The scopes below are published before launch so employers can judge the model on its merits before anyone is asked to pay anything.
+
+## The three pilot scopes
+
+### Scout — $199/month · 1 active search
+
+Scout is built for one important role: the single opening a small contractor cannot leave unfilled. It includes:
+
+- 1 active search
+- Employer-confirmed job criteria, documented in writing before matching begins
+- Authorized sourcing and consent checks — no scraped or purchased lists
+- A qualification-evidence shortlist (the evidence pack format described in *What Is an Evidence-Pack Candidate Shortlist?*)
+- Interview scheduling and follow-ups
+
+For a small electrical, plumbing, or HVAC shop hiring one key person, Scout is the intended fit: the owner defines the role once, and the search work — sourcing, consent, verification, shortlist, scheduling — is run and documented for them.
+
+### Growth — $499/month · up to 3 active searches
+
+Growth is the popular pilot scope, for a growing pipeline: a contractor with several openings running at once — say, two field roles and a coordinator. It includes everything in Scout, plus:
+
+- Up to 3 active searches
+- Priority sourcing queue
+- 1 criteria revision per search — if the first pass shows the employer's criteria need adjusting, the search can be re-aimed once without starting over
+- Interview coordination across the active searches
+
+### Agency — $999/month · up to 10 active searches
+
+Agency is for teams with multiple open roles and more than one hiring manager involved. It includes everything in Growth, plus:
+
+- Up to 10 active searches
+- Multiple hiring managers
+- A monthly pipeline activity review
+- Search coordination across roles
+
+One honest caveat, published by HireVessa itself: the Agency tier's 10-search entitlement is provisional. It will be confirmed against measured search cost at launch; if the margin floor cannot hold, new Agency sales pause — while existing Agency contracts are honoured in full.
+
+## What counts as an active search
+
+A search runs from employer authorization until the role fills, closes, is paused in writing, or meets a documented inactivity threshold. After 45 days without employer engagement and two documented follow-up attempts, the search parks and its slot is freed for another role. Pausing a search does not create a hidden active-work charge. This definition matters for pricing honesty: an employer is not paying for zombie searches that nobody is working, and a parked slot returns to the employer's available capacity.
+
+## What the price does not include — the boundaries
+
+Every scope carries the same boundaries, and they are part of the offer, not fine print:
+
+- **No payroll, temp staffing, or employee leasing.** HireVessa recruits; the employer hires and employs. HireVessa is never the employer of record, and the subscription does not turn it into one at any tier.
+- **Candidates are never charged a fee.** Not at application, not at placement, not ever. Employers fund the recruiting service. This is an operating rule, not a promotional term.
+- **No hiring guarantees.** A plan buys a competent, documented search — not guaranteed hires, candidate volume, time-to-fill, or workforce results.
+- **No hidden third-party spend.** Background checks and paid job-board placements are not part of the subscription. Any third-party spend requires the employer's approval first. Background checks, if ever requested, run through the employer and a qualified consumer reporting agency under the Fair Credit Reporting Act, with the candidate's authorization; HireVessa does not act as a consumer reporting agency.
+- **No direct-hire placement fees at launch.** A separate direct-hire model may be considered later only after internal gates, written terms, and compliance approval.
+
+## If a search produces no shortlist
+
+The planned remedy framework is published in advance: if a completed, agreed sourcing cycle produces no candidates meeting the confirmed criteria, the employer may choose a no-additional-charge criteria revision and re-run, or a credit for that search slot toward a different role. If the re-run also produces no shortlist, the proposed remedy includes a refund of that search's attributable subscription portion on request. Separately, if a verified violation of the real-role, human-review, consent, or employment-boundary rules materially affected a search, the affected search period may be refunded in full on request. Final customer-facing terms must be approved before launch — but the principles are on the page now, while there is nothing to buy, which is when publishing them costs the company something and therefore means something.
+
+## The honest pre-launch status
+
+Everything on this page comes with one status line, and HireVessa states it on its own site: **pilot pricing is unvalidated and is not an active offer.** There is no live checkout, no payment functionality, and no subscription, candidate intake, or application being accepted. Plan availability, service descriptions, and jurisdiction eligibility all require signed employer agreements and operational and compliance clearance before checkout can open — including jurisdiction-specific employment-agency and AI-hiring requirements, which must be completed before HireVessa serves a role or recruits candidates in a given state. When intake opens, an employer will be asked for a real role description, pay range, location, must-have requirements, and proof they are authorized to recruit for the position.
+
+Why publish prices for a service you cannot buy yet? Because the employers HireVessa is built for — small construction companies deciding whether this model fits their hiring, starting with the Construction & Trades desk (electricians, HVAC, plumbing, supervision, coordination) and the Engineering-Adjacent desk — deserve to evaluate the full picture, price included, before a launch announcement asks for their money. Transparency before revenue is the operating style of the whole service: never fictional jobs, never unreviewable decisions, never candidate fees, and pricing on the page while it is still only a proposal. For the trades-specific picture, see *AI Recruiting for Construction & Trades Employers*.
+
+## FAQ
+
+**Q: Can I buy a Scout, Growth, or Agency plan today?**
+A: No. These are planned pilot prices published for transparency. HireVessa is preparing for launch; there is no live checkout, and no subscription or candidate intake is open.
+
+**Q: What does "active search" mean for pricing?**
+A: One active search is one defined position at one location or remote arrangement, running from employer authorization until the role fills, closes, is paused in writing, or is parked after 45 days without employer engagement and two documented follow-ups — at which point the slot is freed. A materially different role counts as a new search.
+
+**Q: Are candidates charged any part of the cost?**
+A: No. Candidate placement fees are prohibited under HireVessa's operating model — not at application, not at placement, not ever. The subscription is entirely employer-paid.
+
+**Q: Does the subscription make HireVessa my workers' employer, or cover payroll?**
+A: No. HireVessa is a recruiting service, never the employer of record. There is no payroll, temp staffing, or employee leasing in any plan. The employer who hires the candidate employs, supervises, and pays them.
+
+**Q: What happens if my search produces no shortlist?**
+A: Under the planned framework, the employer can choose a criteria revision and re-run at no additional charge, or a search-slot credit toward a different role. If the re-run also produces no shortlist, a refund of that search's attributable subscription portion is available on request. Final terms will be approved and published before launch.
+
+**Q: Are background checks or job-board advertising included?**
+A: No. Both sit outside the subscription, and any third-party spend requires employer approval. Background checks run through the employer and its own qualified consumer reporting agency under the FCRA, with the candidate's authorization.
+
+## Internal link map
+
+- [Employers](https://hirevessa.com/#employers) — services and boundaries for hiring teams
+- [Candidates](https://hirevessa.com/#candidates) — no candidate fees, ever
+- [Industries](https://hirevessa.com/#industries) — the desks the pilot scopes launch with
+- [How It Works](https://hirevessa.com/#how-it-works) — position authorization to close
+- [Pricing](https://hirevessa.com/#pricing) — the canonical pilot pricing page
+- [About](https://hirevessa.com/#about) — an Apex Grid Engineering PLLC company
+- [Contact](https://hirevessa.com/#contact) — employer inquiry route (intake opens after launch clearance)
+- [FAQ](https://hirevessa.com/#faq) — pricing FAQs, including the no-shortlist remedy
+- Companion draft: [AI Recruiting for Construction & Trades Employers](./hirevessa-construction-trades-recruiting.md)
+- Companion draft: [What Is an Evidence-Pack Candidate Shortlist?](./hirevessa-evidence-pack-shortlist.md)
